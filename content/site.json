@@ -4,11 +4,11 @@
   "legal_name": "Everyday Future, LLC",
   "year": "2026",
   "base_url": "",
-  "description": "Everyday Future Consulting is a prototyping studio in Fort Collins, CO: computer vision, mechatronics, machine learning and software, from the first test of an idea to production.",
+  "description": "Everyday Future Consulting is a prototyping studio in Fort Collins, CO: computer vision, mechatronics, machine learning, and software, from the first test of an idea to production.",
   "accent": "#3BB4D8",
   "hero_label": "// PROTOTYPING STUDIO",
   "hero_title": "Building things that have never existed before.",
-  "hero_text": "Computer vision, mechatronics, data science, DevSecOps, circuit design, measurement, and strategy. And then also just kinda whatever.",
+  "hero_text": "Computer vision, mechatronics, data science, DevSecOps, CAD design, circuit design, user testing, and strategy. And then also just kinda whatever.",
   "hero_button": "Start a project",
   "capabilities": [
     {
@@ -95,9 +95,10 @@
     "subject": "New project inquiry — everydayfuture website",
     "project_types": [
       "Prototype",
+      "Software Engineering",
+      "Lab Equipment",
       "Prop or special effect",
       "Interactive installation",
-      "Software",
       "Something else"
     ]
   },
