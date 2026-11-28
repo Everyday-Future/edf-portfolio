@@ -1,0 +1,118 @@
+{
+  "name": "Everyday Future",
+  "descriptor": "CONSULTING",
+  "legal_name": "Everyday Future, LLC",
+  "year": "2026",
+  "base_url": "",
+  "description": "Everyday Future Consulting is a prototyping studio in Fort Collins, CO: computer vision, mechatronics, machine learning and software, from the first test of an idea to production.",
+  "accent": "#3BB4D8",
+  "hero_label": "// PROTOTYPING STUDIO",
+  "hero_title": "Building things that have never existed before.",
+  "hero_text": "Computer vision, mechatronics, data science, DevSecOps, circuit design, measurement, and strategy. And then also just kinda whatever.",
+  "hero_button": "Start a project",
+  "capabilities": [
+    {
+      "title": "Mechatronics",
+      "text": "Test rigs, motion control and machines that move."
+    },
+    {
+      "title": "Computer Vision",
+      "text": "Lasers, cameras and calibration. Measurement from images."
+    },
+    {
+      "title": "Art Installations",
+      "text": "Art collaborations and interactive experiences."
+    },
+    {
+      "title": "Software + DevOps",
+      "text": "APIs, pipelines and the infrastructure under them."
+    }
+  ],
+  "sections": [
+    {
+      "id": "work",
+      "dir": "professional",
+      "title": "Professional work",
+      "label": "Work",
+      "noun": "professional projects",
+      "grid": 9,
+      "intro": "Prototypes, lab equipment, production software, and special effects."
+    },
+    {
+      "id": "personal",
+      "dir": "personal",
+      "title": "Personal projects",
+      "label": "Personal",
+      "noun": "personal projects",
+      "grid": 9,
+      "intro": "Art, open-source tools and experiments, made mostly for the love of it."
+    }
+  ],
+  "clients_label": "BUILT FOR",
+  "clients": [
+    {
+      "name": "Universal Pictures",
+      "file": "universal.png",
+      "height": 40
+    },
+    {
+      "name": "Harmony Analytics",
+      "file": "harmony.png",
+      "height": 34
+    },
+    {
+      "name": "Airbus",
+      "file": "airbus.png",
+      "height": 24
+    },
+    {
+      "name": "Mayo Clinic",
+      "file": "mayo.png",
+      "height": 34
+    },
+    {
+      "name": "THAT",
+      "file": "that.png",
+      "height": 34
+    },
+    {
+      "name": "NFL",
+      "file": "nfl.png",
+      "height": 46
+    },
+    {
+      "name": "AKQA",
+      "file": "akqa.png",
+      "height": 28
+    }
+  ],
+  "contact": {
+    "title": "Bring a difficult problem.",
+    "project_title": "Building something similar?",
+    "text": "A new product, a stubborn system, or a complex mixed-media project. If nothing else, it'll be a fun brainstorming session.",
+    "email": "steven.sutton@theeverydayfuture.com",
+    "form_action": "https://formspree.io/f/mwloadkq",
+    "subject": "New project inquiry — everydayfuture website",
+    "project_types": [
+      "Prototype",
+      "Prop or special effect",
+      "Interactive installation",
+      "Software",
+      "Something else"
+    ]
+  },
+  "footer_links": [
+    {
+      "label": "Email",
+      "url": "mailto:steven.sutton@theeverydayfuture.com"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/steven-sutton-653aa7a/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Everyday-Future"
+    }
+  ]
+}
