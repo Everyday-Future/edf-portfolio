@@ -14,4 +14,4 @@ meta: Used for | 3D scanning, product photos, stop motion, time-lapse
 ---
 A modular system of controllable sliders, turntables and pan-tilt heads that position a camera or move it through a custom motion curve. We use it for 3D scanning, product photography, stop motion, custom time-lapses, and all kinds of beautiful problem solving.
 
-The system is modular, so I can re-configure it and adapt it to any project. It's been in use for about ten years, and it's just infinitely useful.
+The system is modular, so I re-configure it and adapt it to any project. For example, it helped me turn around a prototype on the Turf 3D Scanner in less than 24 hours. It's been in use for about ten years, and it's just infinitely useful.
