@@ -2,8 +2,8 @@
 title: Shaw Makerspace
 teaser: A 60,000-square-foot prototyping shop, training 300 engineers in two years by solving real problems in their assigned departments.
 tags: Makerspace, Training
-meta: Collaborator | Season Chapman, Culture Curated
 meta: Collaborator | LaRuthie Mason
+meta: Collaborator | Season Chapman, Culture Curated
 meta: Collaborator | Ish Lewis
 link: Culture Curated, LLC | https://culturecuratedllc.com/#meet-the-team
 link: Related: Freeside and Atlanta Makers | ../freeside-and-atlanta-makers/
